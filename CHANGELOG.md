@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-09
+
+### Added
+- README warning: run locally, never attach logs in cloud chats (claude.ai, ChatGPT); install notes for claude.ai / Claude Desktop.
+- `SKILL.md` rule for cloud chat environments: guidance only, never ask for log uploads.
+
 ## [1.0.1] - 2026-12-09
 
 ### Fixed

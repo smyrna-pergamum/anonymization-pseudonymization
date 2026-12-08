@@ -20,6 +20,8 @@ AI agents usually run on a cloud model. Anything the agent *reads* (file content
 - Does not pass log content to web searches, subagents, uploads, issue trackers or any other remote tool.
 - If something cannot be diagnosed from counts, writes a *local* diagnostic script that prints only masked shapes (letters -> `a`/`A`, digits -> `9`) or field names, never values. Or it asks the user to look locally.
 
+- **Cloud chat environments** (claude.ai web/desktop chat, ChatGPT, other hosted sandboxes): files attached to the chat are already uploaded to the provider. Never ask the user to attach or upload logs there. In such an environment give guidance only (method, GDPR, config) and tell the user to run the scripts locally - with a local coding agent (e.g. Claude Code) or by hand in PowerShell. If a user has already attached real logs, do not process them; say that they were uploaded and recommend deleting the chat and checking whether this is a reportable event.
+
 Tell the user this rule at the start, once, in one or two sentences.
 
 The scripts enforce the storage side: they refuse paths inside OneDrive/Dropbox/Google Drive/iCloud/Nextcloud folders (override `-AllowSyncedFolder` only on explicit user request), lock the vault folder to the current user, and never print original values.

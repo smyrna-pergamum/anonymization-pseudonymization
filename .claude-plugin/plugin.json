@@ -1,7 +1,7 @@
-{
+﻿{
   "name": "anonymization-pseudonymization",
   "displayName": "Anonymization and Pseudonymization",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "GDPR-compliant, fully local anonymization and pseudonymization of incident-response logs (Windows, macOS, Linux, AD/Entra ID, VPN, firewall, DNS, proxy, e-mail, cloud, SaaS, databases, Kubernetes, SIEM) with a protected re-identification mapping list, data inventory and leak validation. PowerShell only; log content never leaves the machine.",
   "author": {
     "name": "smyrna-pergamum",

@@ -70,6 +70,14 @@ Field guide per source: [`references/log-sources.md`](skills/anonymization-pseud
 
 Requirements: Windows PowerShell 5.1 (built into Windows 10/11 and Server) or PowerShell 7+ on Windows, macOS or Linux. Reading `.evtx` requires Windows.
 
+> [!WARNING]
+> **Run it locally - never upload logs to a cloud chat.**
+> The skill is designed for **local** agents (Claude Code, Codex CLI, Gemini CLI, Cursor, ...) or for running the scripts by hand. The agent only starts the scripts and reads counts; the logs stay on your disk.
+>
+> If you install the skill in a **cloud chat** (claude.ai web/desktop chat, ChatGPT and similar), any file you attach there is uploaded to the provider. That is a transfer of personal data and defeats the purpose of the skill. Use the skill there **for guidance only** (method, GDPR, configuration) and never attach real logs, the vault, the mapping or the key. The scripts also need PowerShell, which cloud sandboxes usually do not have.
+>
+> Also keep the case folders (`raw`, `vault`, output) **out of cloud-synchronised folders** (OneDrive, Dropbox, iCloud, Google Drive). The scripts refuse such paths.
+
 ### Claude Code (plugin marketplace)
 
 ```text
@@ -91,6 +99,10 @@ npx skills add smyrna-pergamum/anonymization-pseudonymization
 ```
 
 Options: `-a claude-code` (or another agent) to pick the agent, `-g` to install globally.
+
+### claude.ai / Claude Desktop (guidance only)
+
+Download `anonymization-pseudonymization.zip` from the [latest release](https://github.com/smyrna-pergamum/anonymization-pseudonymization/releases/latest) and upload it under **Settings > Capabilities > Skills**. Read the warning above: do not attach logs in the chat.
 
 ### Manual
 
