@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/banner.png" alt="Anonymization and Pseudonymization - GDPR-compliant, fully local de-identification of incident-response logs" width="100%">
+</p>
+
 # Anonymization and Pseudonymization
 
 **GDPR-compliant, fully local anonymization and pseudonymization of incident-response logs, with a protected re-identification mapping list.**
@@ -14,6 +18,10 @@ After a security incident, logs have to be shared with forensics providers, insu
 3. write a **mapping list** (original -> token) into a locked, local **vault**,
 4. **validate** the result for leaks, and
 5. **encrypt** the mapping.
+
+<p align="center">
+  <img src="docs/images/workflow.png" alt="Workflow: inventory, configure, transform, validate, protect, document" width="100%">
+</p>
 
 > **Log content never leaves the machine.** The scripts run locally, use no network and no external modules, and print counts only. An AI agent using this skill only runs the scripts and reads the summaries; it never reads raw logs, the vault or the output.
 
@@ -182,6 +190,8 @@ See [SECURITY.md](SECURITY.md).
 .claude-plugin/
   marketplace.json          Claude Code marketplace catalog
   plugin.json               Claude Code plugin manifest
+  icon.png                  plugin icon
+docs/images/                README banner and workflow images
 skills/anonymization-pseudonymization/
   SKILL.md                  workflow for AI agents
   AGENTS.md                 agent-neutral safety rules
