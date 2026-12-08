@@ -1,0 +1,33 @@
+{
+  "_comment": "Copy to the case vault (e.g. C:\\IR\\case-001\\vault\\config.json) and adapt. Keys starting with _ are ignored. Keys named Add<Name> extend the built-in default list <Name> instead of replacing it. Omitted keys use the defaults in scripts/LogAnon.Common.ps1 (Get-LADefaultConfig).",
+
+  "Mode": "pseudonymize",
+
+  "_InternalDomains": "Your AD/DNS/mail domains. Hosts and mail addresses below them are pseudonymized; external domains are kept as IOCs.",
+  "InternalDomains": ["corp.local", "contoso.com"],
+
+  "_KeepIPs": "IOC allowlist: attacker infrastructure that must stay readable. Document the legitimate-interest decision.",
+  "KeepIPs": ["203.0.113.66"],
+  "KeepCIDRs": ["198.51.100.0/24"],
+
+  "ExternalDomains": "keep",
+  "KeepDomains": [],
+
+  "_KnownIdentifiersFile": "CSV with columns Type,Value (PERSON, USER, HOST, EMAIL, CUSTOM). Keep it in the vault.",
+  "KnownIdentifiersFile": "C:\\IR\\case-001\\vault\\known-identifiers.csv",
+
+  "AddUserKeys": ["InitiatingProcessAccountName", "AccountUpn", "alternateId", "caller"],
+  "AddHostKeys": ["ComputerDnsName"],
+  "AddPersonKeys": [],
+  "AddSubjectKeys": [],
+  "AddKeepUsers": ["svc-backup-prod"],
+  "AddKeepHosts": [],
+
+  "PreserveSubnet24": true,
+  "KeepMacOui": false,
+  "MailSubject": "pseudonymize",
+  "EmlBody": "redact",
+  "TimeShiftDays": 0,
+  "MinSweepLength": 3,
+  "BlockSyncedFolders": true
+}

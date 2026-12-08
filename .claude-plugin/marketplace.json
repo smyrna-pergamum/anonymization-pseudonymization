@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "smyrna-pergamum-skills",
+  "description": "Privacy and incident-response skills by smyrna-pergamum.",
+  "owner": {
+    "name": "smyrna-pergamum",
+    "url": "https://github.com/smyrna-pergamum"
+  },
+  "plugins": [
+    {
+      "name": "anonymization-pseudonymization",
+      "source": "./",
+      "description": "GDPR-compliant, fully local anonymization and pseudonymization of incident-response logs with a protected mapping list, data inventory and leak validation.",
+      "category": "security",
+      "tags": ["gdpr", "privacy", "incident-response", "dfir", "logs", "anonymization", "pseudonymization"]
+    }
+  ]
+}

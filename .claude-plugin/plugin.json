@@ -1,0 +1,25 @@
+{
+  "name": "anonymization-pseudonymization",
+  "displayName": "Anonymization and Pseudonymization",
+  "version": "1.0.0",
+  "description": "GDPR-compliant, fully local anonymization and pseudonymization of incident-response logs (Windows, macOS, Linux, AD/Entra ID, VPN, firewall, DNS, proxy, e-mail, cloud, SaaS, databases, Kubernetes, SIEM) with a protected re-identification mapping list, data inventory and leak validation. PowerShell only; log content never leaves the machine.",
+  "author": {
+    "name": "smyrna-pergamum",
+    "url": "https://github.com/smyrna-pergamum"
+  },
+  "homepage": "https://github.com/smyrna-pergamum/anonymization-pseudonymization",
+  "repository": "https://github.com/smyrna-pergamum/anonymization-pseudonymization",
+  "license": "Apache-2.0",
+  "keywords": [
+    "gdpr",
+    "dsgvo",
+    "anonymization",
+    "pseudonymization",
+    "incident-response",
+    "dfir",
+    "forensics",
+    "logs",
+    "privacy",
+    "powershell"
+  ]
+}

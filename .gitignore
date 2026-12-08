@@ -1,0 +1,23 @@
+# Never commit case data: vault artifacts, logs, outputs
+*.key
+mapping-*.csv
+mapping-*.csv.enc
+files-*.csv
+run-*.json
+inventory-detail.csv
+inventory-summary.md
+_anonymization-report.*
+_validation-report.*
+*.evtx
+*.evt
+*.log
+*.jsonl
+*.ndjson
+*.eml
+*.gz
+*.zip
+*.7z
+raw/
+vault/
+pseudonymized/
+anonymized/
